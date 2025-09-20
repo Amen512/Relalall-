@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Social App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📸 Mini Social App</h1>
+
+  <form id="postForm">
+    <input type="text" id="username" placeholder="اسمك" required>
+    <input type="text" id="caption" placeholder="اكتب منشور..." required>
+    <input type="url" id="imageUrl" placeholder="رابط صورة (اختياري)">
+    <button type="submit">نشر</button>
+  </form>
+
+  <div id="feed"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
